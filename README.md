@@ -13,3 +13,5 @@ Aprendendo GitHub. A partir dessa data vamos aprender o GitHub, o que é, para q
 - Terminar os exercícios do Projeto 01.
 - Estudar a busca binária.
 - Publicar meus projetos de dados aqui no GitHub.
+
+- Estou apenas criando mais um commit para aprender a atualizar o reaeme usando o commit
